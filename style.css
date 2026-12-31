@@ -73,7 +73,7 @@ body {
 }
 
 .task-list input:checked + label{
-    text-decoration: line-through dashed;
+    text-decoration:line-through;
     text-decoration-thickness: 2px; /* Optional: makes the dashes easier to see */
     color: #9CA3AF;
 }
